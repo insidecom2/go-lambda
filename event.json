@@ -1,0 +1,20 @@
+{
+  "version": "2.0",
+  "routeKey": "GET /api/v1/health",
+  "rawPath": "/api/v1/health",
+  "rawQueryString": "",
+  "headers": {
+    "host": "localhost",
+    "user-agent": "curl"
+  },
+  "requestContext": {
+    "http": {
+      "method": "GET",
+      "path": "/api/v1/health",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "127.0.0.1",
+      "userAgent": "curl"
+    }
+  },
+  "isBase64Encoded": false
+}
