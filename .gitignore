@@ -28,7 +28,11 @@ go.work.sum
 
 # env file
 .env
+/env
+/bootstrap
+/function.zip
 /localstack-data
+/tmp/
 # Editor/IDE
 # .idea/
 # .vscode/
